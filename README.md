@@ -1,5 +1,5 @@
 # west-mi-hmda-spatial-disparities
-**CIS 635 Spatial Data Science** — *2025 West Michigan HMDA Mortgage Pricing & Lending Disparity Analysis Across Protected and Low-Income Neighborhoods*
+**Spatial Data Science** — *2025 West Michigan HMDA Mortgage Pricing & Lending Disparity Analysis Across Protected and Low-Income Neighborhoods*
 
 ## Overview
 This repository implements a reproducible Python **Three-Pillar Spatial Knowledge Graph & Econometric Pipeline** evaluating 2025 Home Mortgage Disclosure Act (HMDA) mortgage pricing (APR-over-APOR rate spreads), High-Priced/High-Cost incidence (HPML/HOEPA), and underwriting denial rates across **10 contiguous West Michigan counties** (`409` populated Census tracts and `305` active originating Legal Entity Identifiers [`LEIs`]).
