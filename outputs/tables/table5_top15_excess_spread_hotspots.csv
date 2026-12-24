@@ -1,0 +1,16 @@
+GEOID,county_name,tract_tier,priced_loans,obs_spread_bps,exp_spread_bps,excess_spread_bps,spread_z,obs_hpml_pct,obs_denial_pct,lisa_spread_cluster,top_lender_name,top_lender_share_pct,active_lenders_in_tract
+26015010404,Barry,Neither,72.0,422.3,261.86,160.45,16.68,79.17,51.68,Not Significant (p >= 0.05),21St Mortgage Corporation,73.6,10.0
+26077001511,Kalamazoo,Dual (LMI & Maj-Min),14.0,625.66,268.88,356.77,16.36,100.0,81.08,Not Significant (p >= 0.05),21St Mortgage Corporation,100.0,1.0
+26077002910,Kalamazoo,LMI Only,46.0,315.98,145.98,170.0,14.13,58.7,51.55,Not Significant (p >= 0.05),21St Mortgage Corporation,54.3,18.0
+26081014504,Kent,Neither,56.0,274.85,156.16,118.68,10.88,57.14,48.15,Not Significant (p >= 0.05),21St Mortgage Corporation,55.4,17.0
+26081014701,Kent,Dual (LMI & Maj-Min),88.0,325.5,231.96,93.54,10.75,62.5,50.0,Not Significant (p >= 0.05),21St Mortgage Corporation,56.8,13.0
+26081014703,Kent,Dual (LMI & Maj-Min),46.0,323.29,196.15,127.14,10.57,60.87,77.11,Not Significant (p >= 0.05),"Triad Financial Services, Inc.",23.9,16.0
+26081011101,Kent,Neither,66.0,170.26,85.99,84.27,8.39,43.94,37.14,Not Significant (p >= 0.05),"Triad Financial Services, Inc.",24.2,22.0
+26139022001,Ottawa,Neither,91.0,168.17,107.17,60.99,7.13,40.66,36.99,Not Significant (p >= 0.05),21St Mortgage Corporation,33.0,26.0
+26121002601,Muskegon,LMI Only,65.0,230.54,166.61,63.93,6.32,43.08,43.97,Not Significant (p >= 0.05),21St Mortgage Corporation,35.4,19.0
+26121003300,Muskegon,Neither,47.0,135.28,70.22,65.07,5.47,25.53,24.19,Not Significant (p >= 0.05),"Triad Financial Services, Inc.",17.0,21.0
+26077006701,Kalamazoo,LMI Only,27.0,207.23,130.61,76.62,4.88,40.74,61.97,Not Significant (p >= 0.05),21St Mortgage Corporation,14.8,20.0
+26081010401,Kent,Neither,54.0,95.18,43.68,51.5,4.64,18.52,23.94,Not Significant (p >= 0.05),Lake Michigan Credit Union,24.1,27.0
+26077003007,Kalamazoo,Neither,68.0,74.96,31.05,43.91,4.44,14.71,21.35,High-High Hotspot,Lake Michigan Credit Union,14.7,30.0
+26081011701,Kent,Neither,67.0,127.75,83.85,43.9,4.4,20.9,41.23,Not Significant (p >= 0.05),Lake Michigan Credit Union,29.9,23.0
+26127010800,Oceana,Neither,19.0,144.03,62.28,81.75,4.37,26.32,20.83,Not Significant (p >= 0.05),Lake Michigan Credit Union,21.1,10.0

@@ -1,0 +1,6 @@
+Institutional_Archetype,Priced_Loans,Median_Loan_$k,Share_of_Region_Neither_%,Share_of_Region_Dual_%,LMI_Dual_Share_Within_Archetype_%,Raw_Spread_All_bps,Cond_Spread_Neither_bps,Cond_Spread_LMI_Dual_bps,Within_Archetype_LMI_Gap_bps,HPML_Rate_%
+1A. Traditional Bank (Depository/Portfolio),3684,275.0,21.4,22.3,18.1,21.1,-0.2,-33.7,-33.6,1.85
+1B. Credit Union (Portfolio/Member),5602,285.0,33.9,23.1,15.0,3.9,-18.8,-43.2,-24.4,0.55
+2. FinTech / Automated Non-Bank,2350,275.0,13.0,14.9,22.5,28.0,-2.3,-12.7,-10.4,2.26
+3. Traditional Non-Bank,5002,255.0,27.9,31.3,21.4,46.5,6.9,-9.1,-16.0,3.46
+5. Manufactured-Home / Chattel,745,65.0,3.7,8.4,30.1,456.3,182.4,232.0,49.6,99.6

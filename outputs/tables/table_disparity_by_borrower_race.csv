@@ -1,0 +1,7 @@
+Group,Decided_Apps,Originated_w_Spread,Denial_Rate_%,HPML_Rate_%,Mean_Rate_Spread,Median_Rate_Spread,FHA_Share_%,Median_CLTV_%,DTI_50Plus_Share_%,Median_Loan_Costs_$
+White,16780,14447,11.34,5.05,0.374,0.193,10.3,89.9,8.3,4133.0
+Race Not Available,3216,2000,36.5,19.5,0.796,0.323,8.7,91.3,25.6,4562.0
+Black or African American,861,560,34.84,10.18,0.698,0.38,22.5,95.7,18.7,4875.0
+Joint,523,439,13.96,10.02,0.646,0.249,11.3,93.5,8.2,4650.0
+Asian,416,361,12.02,4.16,0.149,0.038,6.5,84.3,10.0,4141.0
+American Indian or Alaska Native,122,80,31.97,11.25,0.866,0.371,19.7,94.5,16.2,5782.0

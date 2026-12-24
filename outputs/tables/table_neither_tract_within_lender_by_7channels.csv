@@ -1,0 +1,29 @@
+Trait_Panel,Sector_Group,Is_Bank,Channel,Channel_Short,Decided_Apps_Trait,Priced_Occurrences_Trait,Within_Lender_Diff_bps,p_value
+A. Minority Borrowers (All vs. White Non-Hisp),1. Traditional Banks,True,3. Local & Community Bank (<$10B),Local & Community Bank (<$10B),187,148,-3.5,0.3581
+A. Minority Borrowers (All vs. White Non-Hisp),1. Traditional Banks,True,1. Money Center & Super-Regional (>=$100B),Money Center Bank (>=$100B),174,138,-8.6,0.0561
+A. Minority Borrowers (All vs. White Non-Hisp),1. Traditional Banks,True,2. Mid-Size Regional Bank ($10B-$100B),Mid-Size Regional Bank ($10B-$100B),76,57,-10.4,0.1012
+A. Minority Borrowers (All vs. White Non-Hisp),2. Credit Unions & Non-Banks,False,6. Wholesale / Broker Tech Non-Bank (UWM),Wholesale Tech (UWM),182,168,9.6,0.0503
+A. Minority Borrowers (All vs. White Non-Hisp),2. Credit Unions & Non-Banks,False,7. Traditional Non-Bank,Traditional Non-Bank,474,417,6.0,0.0215
+A. Minority Borrowers (All vs. White Non-Hisp),2. Credit Unions & Non-Banks,False,5. Direct-to-Consumer FinTech,DTC FinTech (Rocket/Zillow),116,106,2.6,0.5926
+A. Minority Borrowers (All vs. White Non-Hisp),2. Credit Unions & Non-Banks,False,4. Credit Union (Member Portfolio),Credit Union (Portfolio),587,542,1.9,0.4059
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),1. Traditional Banks,True,1. Money Center & Super-Regional (>=$100B),Money Center Bank (>=$100B),289,239,-15.4,0.0
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),1. Traditional Banks,True,3. Local & Community Bank (<$10B),Local & Community Bank (<$10B),386,272,-23.9,0.0
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),1. Traditional Banks,True,2. Mid-Size Regional Bank ($10B-$100B),Mid-Size Regional Bank ($10B-$100B),182,153,-33.9,0.0
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),2. Credit Unions & Non-Banks,False,5. Direct-to-Consumer FinTech,DTC FinTech (Rocket/Zillow),279,235,-10.2,0.0014
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),2. Credit Unions & Non-Banks,False,4. Credit Union (Member Portfolio),Credit Union (Portfolio),1116,1028,-17.0,0.0
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),2. Credit Unions & Non-Banks,False,7. Traditional Non-Bank,Traditional Non-Bank,1231,1130,-19.4,0.0
+B. Low-Income Borrowers (<80% Census/FFIEC Area MFI),2. Credit Unions & Non-Banks,False,6. Wholesale / Broker Tech Non-Bank (UWM),Wholesale Tech (UWM),305,281,-24.8,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),1. Traditional Banks,True,1. Money Center & Super-Regional (>=$100B),Money Center Bank (>=$100B),207,184,18.2,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),1. Traditional Banks,True,3. Local & Community Bank (<$10B),Local & Community Bank (<$10B),271,248,16.6,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),1. Traditional Banks,True,2. Mid-Size Regional Bank ($10B-$100B),Mid-Size Regional Bank ($10B-$100B),117,92,8.7,0.0244
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),2. Credit Unions & Non-Banks,False,7. Traditional Non-Bank,Traditional Non-Bank,1410,1307,24.4,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),2. Credit Unions & Non-Banks,False,4. Credit Union (Member Portfolio),Credit Union (Portfolio),1047,987,19.1,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),2. Credit Unions & Non-Banks,False,5. Direct-to-Consumer FinTech,DTC FinTech (Rocket/Zillow),425,392,17.2,0.0
+C. High-LTV Borrowers (CLTV >= 95% vs. <95%),2. Credit Unions & Non-Banks,False,6. Wholesale / Broker Tech Non-Bank (UWM),Wholesale Tech (UWM),412,369,6.6,0.0361
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),1. Traditional Banks,True,1. Money Center & Super-Regional (>=$100B),Money Center Bank (>=$100B),278,218,13.4,0.0
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),1. Traditional Banks,True,3. Local & Community Bank (<$10B),Local & Community Bank (<$10B),323,270,11.4,0.0001
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),1. Traditional Banks,True,2. Mid-Size Regional Bank ($10B-$100B),Mid-Size Regional Bank ($10B-$100B),139,105,5.2,0.1187
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),2. Credit Unions & Non-Banks,False,4. Credit Union (Member Portfolio),Credit Union (Portfolio),1036,938,10.8,0.0
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),2. Credit Unions & Non-Banks,False,7. Traditional Non-Bank,Traditional Non-Bank,1086,996,9.7,0.0
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),2. Credit Unions & Non-Banks,False,5. Direct-to-Consumer FinTech,DTC FinTech (Rocket/Zillow),352,306,3.6,0.2047
+D. High-DTI Borrowers (DTI >= 45% vs. <45%),2. Credit Unions & Non-Banks,False,6. Wholesale / Broker Tech Non-Bank (UWM),Wholesale Tech (UWM),377,337,1.6,0.6179

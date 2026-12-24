@@ -1,0 +1,10 @@
+# Large raw HMDA & intermediate spatial caches (>50-100 MB)
+state_MI.csv
+*.parquet
+*.geoparquet
+*_cached.geojson
+_notebook_backups/
+*.bak
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store

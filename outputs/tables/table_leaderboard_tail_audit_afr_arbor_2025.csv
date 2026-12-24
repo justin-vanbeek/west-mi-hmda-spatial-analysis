@@ -1,0 +1,7 @@
+originator_tail_role,tract_regime,n_loans,median_loan_k,median_cltv_pct,fha_share_pct,affixed_mfg_share_pct,median_note_rate_pct,median_closing_costs_usd,median_closing_costs_pct,mean_raw_spread_bps,mean_ols_expected_bps,mean_cond_resid_bps,median_cond_resid_bps
+Arbor Financial Credit Union (Ch.4 Left Tail),LMI_or_MajMin,35,195.0,91.1,11.4,0.0,6.5,3955.0,2.43,-1.06,29.27,-30.33,-19.8
+Arbor Financial Credit Union (Ch.4 Left Tail),Neither,157,255.0,81.0,3.8,0.6,6.5,3815.0,1.55,15.66,21.03,-5.37,-2.76
+Arbor Financial Credit Union (Ch.4 Left Tail),All_Stage2,192,245.0,81.8,5.2,0.5,6.5,3816.0,1.67,12.61,22.53,-9.92,-3.9
+American Financial Resources (Ch.6 Right Tail),LMI_or_MajMin,20,215.0,94.7,60.0,5.0,7.06,7623.0,3.73,93.43,51.31,42.12,44.56
+American Financial Resources (Ch.6 Right Tail),Neither,32,265.0,95.8,50.0,12.5,6.62,7125.0,2.89,69.53,42.05,27.48,17.1
+American Financial Resources (Ch.6 Right Tail),All_Stage2,52,235.0,95.7,53.8,9.6,6.69,7125.0,3.22,78.72,45.61,33.11,24.48

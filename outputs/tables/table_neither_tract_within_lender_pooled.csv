@@ -1,0 +1,9 @@
+Borrower_Characteristic,Decided_Apps,Priced_Occurrences,Trait_Share_%,Mean_Spread_With_bps,Mean_Spread_Peers_bps,Raw_Within_Lender_Diff_bps,Controlled_Within_Lender_Diff_bps,Controlled_pval,Within_Lender_HPML_Diff_pp
+PMI-Tier LTV (CLTV > 80% vs. <=80%),8536,8536,64.8,30.6,5.0,22.6,23.7,0.0,1.03
+High LTV (CLTV >= 95% vs. <95%),3579,3579,27.2,37.3,15.7,18.0,19.0,0.0,0.26
+High DTI (DTI >= 45% vs. <45%),3170,3170,24.1,27.1,19.9,5.3,9.1,0.0,0.72
+Black / Hispanic / Indigenous (vs. White Non-Hisp),1023,1023,9.1,34.9,20.5,10.3,4.1,0.0194,1.05
+AUS Cliff DTI (DTI >= 50% vs. <50%),592,592,4.5,29.0,21.2,3.9,3.0,0.2004,1.98
+Minority Borrower (All vs. White Non-Hisp),1576,1576,13.4,28.2,20.5,6.2,1.9,0.1543,0.74
+"Low-Income Borrower (<80% Area MFI, Excl. Loan-Size Ctrl)",3338,3338,25.3,17.3,23.1,-9.5,-11.4,0.0,-0.56
+"Low-Income Borrower (<80% Area MFI, Size+Risk Adj.)",3338,3338,25.3,17.3,23.1,-9.5,-19.2,0.0,-1.08

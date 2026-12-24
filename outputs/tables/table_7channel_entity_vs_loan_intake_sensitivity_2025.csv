@@ -1,0 +1,8 @@
+channel_id,channel_label,n_entity_modal,n_loan_level_intake,net_reallocated_loans,cond_spread_entity_bps,cond_spread_loan_level_bps,loan_minus_entity_diff_bps
+1,1. Money-Center & Super-Regional Chartered Banks (>=$100B),1237,1237,0,-8.46,-8.46,0.0
+2,2. Mid-Size Regional Chartered Banks ($10–100B),578,578,0,-11.42,-11.42,0.0
+3,3. Local & Community Chartered Banks (<$10B),1750,1750,0,9.14,9.14,0.0
+4,4. Credit Unions (Member Portfolio),5610,5610,0,-15.5,-15.5,0.0
+5,5. Direct-to-Consumer FinTechs (Online Algorithmic),748,510,-238,2.89,6.69,3.8
+6,6. Wholesale / Broker Platforms (UWM Model),1492,1816,324,11.61,10.11,-1.5
+7,7. Traditional Retail Non-Banks,5220,5134,-86,13.14,12.91,-0.23

@@ -1,0 +1,8 @@
+Channel,Loans,Overall_vs_Pop_Mean_bps,Non_LMI_Neither_bps,LMI_or_MajMin_bps,Channel_LMI_Diff_bps,Within_Same_Lender_LMI_Diff_bps,Within_Lender_pval
+1. Money-Center & Super-Regional Chartered Banks (>=$100B),1237,-8.5,-6.9,-15.0,-8.1,-6.7,0.0398
+2. Mid-Size Regional Chartered Banks ($10–100B),578,-11.4,-8.9,-18.1,-9.2,-6.1,0.0725
+3. Local & Community Chartered Banks (<$10B),1750,9.1,11.6,-1.1,-12.7,-12.6,0.0008
+4. Credit Unions (Member Portfolio),5610,-15.5,-15.2,-17.1,-2.0,-1.7,0.3456
+5. Direct-to-Consumer FinTechs (Online Algorithmic),748,2.9,1.7,7.0,5.4,6.6,0.0828
+6. Wholesale / Broker Platforms (UWM Model),1492,11.6,12.2,10.0,-2.2,2.7,0.3849
+7. Traditional Retail Non-Banks,5220,13.1,14.0,10.4,-3.5,-2.2,0.1483

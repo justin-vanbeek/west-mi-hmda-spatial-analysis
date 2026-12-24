@@ -1,0 +1,7 @@
+Metric,Tracts_Evaluated,Global_Morans_I,Expected_I,Z_Score,Perm_p_value,LISA_High_High_Tracts,LISA_Low_Low_Tracts
+Raw Mean Rate Spread (bps),409,0.0513,-0.0025,1.78,0.06,8,49
+Excess Rate Spread Residual (bps),409,0.1778,-0.0025,6.72,0.001,13,64
+Raw HPML Incidence (%),409,0.0377,-0.0025,1.5,0.076,10,37
+Excess HPML Residual (pp),409,0.0482,-0.0025,1.74,0.053,11,20
+Raw Mortgage Denial Rate (%),409,0.061,-0.0025,2.29,0.014,4,35
+Excess Denial Residual (pp),409,0.0712,-0.0025,2.62,0.003,14,28

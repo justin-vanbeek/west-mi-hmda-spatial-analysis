@@ -1,0 +1,8 @@
+Group,Decided_Apps,Originated_w_Spread,Denial_Rate_%,HPML_Rate_%,Mean_Rate_Spread,Median_Rate_Spread,FHA_Share_%,Median_CLTV_%,DTI_50Plus_Share_%,Median_Loan_Costs_$
+West Michigan (All),21972,17916,16.22,6.98,0.437,0.209,10.5,90.5,11.3,4201.0
+Neither LMI nor Maj-Min,16960,14091,14.44,6.12,0.385,0.18,8.7,89.1,10.6,4189.0
+LMI Only (<80% MFI),2796,2219,18.88,8.92,0.587,0.318,14.8,94.3,11.4,4224.0
+Maj-Min Only (>=50% Min.),448,388,11.61,6.44,0.343,0.188,16.3,92.7,11.7,4429.0
+Dual: LMI & Maj-Min,1768,1218,30.2,13.55,0.793,0.383,19.7,95.6,18.4,4304.0
+All LMI Tracts (Pooled),4564,3437,23.27,10.56,0.66,0.333,16.7,94.9,14.1,4254.0
+All Maj-Min Tracts (Pooled),2216,1606,26.44,11.83,0.684,0.325,19.0,95.1,17.0,4312.0
