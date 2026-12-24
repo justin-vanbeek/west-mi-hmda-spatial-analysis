@@ -15,16 +15,17 @@ Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC
 
 `channel_taxonomy_engine.py` classifies all 432 filing LEIs via FFIEC/NIC/NCUA charter records, GLEIF ultimate-parent BHC consolidation (e.g., rolling *Macatawa Bank* and sister charters into *Wintrust Financial Corp.*, while disambiguating East Lansing's *First National Bank of America* from *Bank of America* by LEI), and loan-level `submission_of_application` broker/TPO intake flags:
 
-| Tier | Institutional Channel | Stage 2 Loans (`entity_tier_id`) | Share | Loan-Intake Count (`orig_tier_id`) | Pricing Regime vs. Controls |
-| :---: | :--- | :---: | :---: | :---: | :--- |
-| **1** | **Money-Center & Super-Regional Banks (`>=$100B`)** | 1,237 | 7.4% | 1,237 | Net Discount (`~ -8.5 to -11.4 bps`) |
-| **2** | **Mid-Size Regional Banks (`$10B–$100B`)** | 578 | 3.5% | 578 | Net Discount (`~ -8.5 to -11.4 bps`) |
-| **3** | **Local & Community Banks (`<$10B`)** | 1,750 | 10.5% | 1,750 | Net Discount (`~ -8.5 to -11.4 bps`) |
-| **4** | **Credit Unions (Member Portfolio)** | 5,610 | 33.7% | 5,610 | Deepest Discount (`~ -15.5 bps`) |
-| **5** | **Direct-to-Consumer FinTechs (Online Algorithmic)** | 748 | 4.5% | ~690 | Near-Benchmark / Mild Positive |
-| **6** | **Wholesale / Broker Platforms (`UWM` / TPO)** | 1,492 | 9.0% | **1,816** *(+324 hybrid TPO)* | Positive Premium (`~ +10.1 to +11.6 bps`) |
-| **7** | **Traditional Distributed-Retail Non-Banks** | 5,220 | 31.4% | ~4,954 | Positive Premium (`~ +13.1 bps`) |
-| *(8)* | *Manufactured-Home / Chattel Specialists (Stage 1 LISA only)* | *Excluded* | — | *Excluded* | *Chattel APR regime (`+210 to +450 bps`)* |
+| Tier | Institutional Channel | Modal Loans (`entity_tier_id`) | Modal Share | Loan-Intake Count (`orig_tier_id`) | Net Intake Shift | Peer-Adjusted Spread vs. Controls |
+| :---: | :--- | :---: | :---: | :---: | :---: | :--- |
+| **1** | **Money-Center & Super-Regional Banks (`>=$100B`)** | 1,237 | 7.4% | 1,237 | `0` | `-8.5 bps` (`-6.7 bps` within-LEI CRA diff.) |
+| **2** | **Mid-Size Regional Banks (`$10B–$100B`)** | 578 | 3.5% | 578 | `0` | `-11.4 bps` (`-18.1 bps` in LMI/Maj-Min) |
+| **3** | **Local & Community Banks (`<$10B`)** | 1,750 | 10.5% | 1,750 | `0` | `+9.1 bps` (`-12.6 bps` within-LEI CRA discount) |
+| **4** | **Credit Unions (Member Portfolio)** | 5,610 | 33.7% | 5,610 | `0` | `-15.5 bps` (Deepest regional discount) |
+| **5** | **Direct-to-Consumer FinTechs (Online Algorithmic)** | 748 | 4.5% | 510 | `-238` *(Rocket TPO -> Ch.6)* | `+2.9 bps` modal (`+6.7 bps` direct-only) |
+| **6** | **Wholesale / Broker Platforms (`UWM` / TPO)** | 1,492 | 9.0% | 1,816 | `+324` *(+351 TPO in, -27 direct out)* | `+11.6 bps` modal (`+10.1 bps` intake) |
+| **7** | **Traditional Distributed-Retail Non-Banks** | 5,220 | 31.4% | 5,134 | `-86` *(-113 TPO out, +27 direct in)* | `+13.1 bps` modal (`+12.9 bps` intake) |
+| **Total** | **Stage 2 Clean Real-Property Sample (`295` LEIs)** | **16,635** | **100.0%** | **16,635** | **`0` (Zero-Sum)** | **`0.0 bps` Centered (`23.9 bps` Raw Mean)** |
+| *(8)* | *Manufactured-Home / Chattel (`11` LEIs, Stage 1 LISA)* | *Excluded* | — | *Excluded* | — | *`+456.3 bps` raw chattel regime (`99.6%` HPML)* |
 
 *Note on Dual-Channel Hybrid Originators:* `324` Stage 2 loans submitted through third-party mortgage brokers (`submission_of_application = 2`) were funded by hybrid retail/FinTech LEIs (such as *Rocket Pro TPO* and *NewRez* wholesale divisions), shifting Channel 6 from `1,492` (`9.0%`) on an entity-modal basis to `1,816` (`10.9%`) on a loan-intake basis.
 
