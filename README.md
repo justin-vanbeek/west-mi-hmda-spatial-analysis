@@ -30,11 +30,12 @@ Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC
 
 ## 3. Core Econometric & Spatial Findings
 
-1. **Manufactured-Home Chattel Drives Macro Spatial Hotspots (`Stage 1 LISA`):** Across the `409` evaluated land tracts, excess rate spread exhibits strong spatial clustering (Global Moran's $I = 0.1778$, $Z = 6.15$, $p = 0.001$), with `13` High-High hotspots aligning with manufactured-home communities and Tier 8 chattel lending rather than conventional neighborhood redlining. Real-estate-titled manufactured homes inside Stage 2 (`n = 433`) carry a `+18.82 bps` collateral premium, and restricting Stage 2 to site-built-only homes (`N = 16,202`) leaves all seven channel differentials intact.
-2. **Place-Based CRA Asymmetry & Cross-Channel Sorting (`5-Panel Series, N = 16,635`):**
+
+1. **Place-Based CRA Asymmetry & Cross-Channel Sorting (`5-Panel Series, N = 16,635`):**
    * **Overall Market (`Panel A`):** Objective loan and borrower underwriting controls (`log_loan_amount`, `log_income`, `CLTV`, `DTI`, `50% AUS cliff`, `FHA/VA/USDA`, and county fixed effects) reduce raw Black–White (`+13.5 bps`) and Hispanic–White (`+13.0 bps`) spread differences to `+2.2 bps` and `+5.3 bps`.
    * **Inside CRA-Targeted Tracts (`Panels B & D`) vs. Outside (`Panel E`, `'Neither'` Tracts, `N = 13,168`):** Inside LMI-Only (`0.0 bps`) and Dual LMI & Majority-Minority (`-6.7 bps`, `61.4%` bank and credit-union capture) tracts, Black pricing gaps disappear. Outside designated neighborhoods in `'Neither'` tracts—where place-based CRA tract credit turns off—Black chartered-bank share falls from `28.5%` to `17.8%`, non-bank share rises to `50.9%` (vs. `38.7%` for `>=80% MFI` Non-Hispanic White buyers at `+1.0 bps` parity), and a `+7.6 bps` gap reappears.
    * **Within-Lender Collapse (`LEI FE`):** Adding institution fixed effects (`C(lei)`) collapses post-fundamentals Hispanic/Latino residuals from `+5.3` to `+1.8 bps` regionally, `+9.9` to `+1.8 bps` in Dual tracts, and `+6.0` to `+2.6 bps` in `'Neither'` tracts, demonstrating cross-channel sorting between deposit-funded banks/credit unions and higher-spread broker/retail non-banks.
+2. **Manufactured-Home Chattel Drives Macro Spatial Hotspots (`Stage 1 LISA`):** Across the `409` evaluated land tracts, excess rate spread exhibits strong spatial clustering (Global Moran's $I = 0.1778$, $Z = 6.15$, $p = 0.001$), with `13` High-High hotspots aligning with manufactured-home communities and Tier 8 chattel lending rather than conventional neighborhood redlining. Real-estate-titled manufactured homes inside Stage 2 (`n = 433`) carry a `+18.82 bps` collateral premium, and restricting Stage 2 to site-built-only homes (`N = 16,202`) leaves all seven channel differentials intact.
 
 ## 4. Repository Pipeline & Three-Map Interactive Suite
 
