@@ -1,0 +1,23 @@
+,Coef_pct_pts,Std_Err,CI_95_Low,CI_95_High,p_value
+Intercept,15.1438,1.242,12.7094,17.5781,0.0
+"C(loan_type_label, Treatment(reference='Conventional'))[T.FHA]",-0.0516,0.0487,-0.147,0.0439,0.2897
+"C(loan_type_label, Treatment(reference='Conventional'))[T.USDA/FSA]",-0.3458,0.0746,-0.4919,-0.1996,0.0
+"C(loan_type_label, Treatment(reference='Conventional'))[T.VA]",-0.6475,0.0298,-0.706,-0.589,0.0
+C(county_name)[T.Barry],0.0916,0.2024,-0.3051,0.4883,0.6508
+C(county_name)[T.Ionia],-0.1557,0.0876,-0.3273,0.0159,0.0753
+C(county_name)[T.Kalamazoo],-0.2871,0.063,-0.4105,-0.1636,0.0
+C(county_name)[T.Kent],-0.0267,0.0569,-0.1383,0.0848,0.6385
+C(county_name)[T.Montcalm],-0.1416,0.0645,-0.268,-0.0152,0.0282
+C(county_name)[T.Muskegon],-0.1475,0.0717,-0.2881,-0.0069,0.0397
+C(county_name)[T.Newaygo],-0.1045,0.0536,-0.2096,0.0007,0.0515
+C(county_name)[T.Oceana],-0.1548,0.1168,-0.3837,0.0741,0.1849
+C(county_name)[T.Ottawa],0.0128,0.06,-0.1048,0.1305,0.8306
+is_LMI,-0.1156,0.0588,-0.2307,-0.0004,0.0493
+is_MajMin,-0.0319,0.1073,-0.2422,0.1784,0.7664
+bachelors_or_higher_pct,0.0008,0.0012,-0.0015,0.003,0.514
+log_income,1.0286,0.0807,0.8705,1.1867,0.0
+log_loan_amount,-1.7969,0.1415,-2.0742,-1.5196,0.0
+dti_numeric,0.0285,0.0021,0.0244,0.0327,0.0
+tract_unemployment_rate,-0.005,0.0074,-0.0195,0.0094,0.4949
+dti_50plus,0.0126,0.0439,-0.0735,0.0987,0.7745
+cltv_clean,0.0234,0.0015,0.0206,0.0263,0.0

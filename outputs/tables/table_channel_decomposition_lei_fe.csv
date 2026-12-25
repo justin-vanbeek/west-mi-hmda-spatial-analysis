@@ -8,6 +8,6 @@ HPML Prob (pp),Spec C: + Within-Lender Fixed Effects (LEI),17449,412,0.13,0.75,0
 Rate Spread (pct pts),Spec A: Baseline Financials + County FE,17449,412,-0.024,0.6768,-0.007,0.9412,0.3161
 Rate Spread (pct pts),"Spec B: + Product (FHA/VA), CLTV & 50% DTI",17449,412,-0.121,0.0224,-0.058,0.5085,0.4273
 Rate Spread (pct pts),Spec C: + Within-Lender Fixed Effects (LEI),17449,412,-0.012,0.4638,-0.013,0.5756,0.7734
-Rate Spread — No Chattel (pct pts),Spec A: Baseline Financials + County FE,16197,412,-0.027,0.6795,0.013,0.9106,0.3398
-Rate Spread — No Chattel (pct pts),"Spec B: + Product (FHA/VA), CLTV & 50% DTI",16197,412,-0.125,0.0353,-0.04,0.7123,0.4553
-Rate Spread — No Chattel (pct pts),Spec C: + Within-Lender Fixed Effects (LEI),16197,412,-0.012,0.4775,-0.013,0.568,0.7756
+Rate Spread — No Chattel (pct pts),Spec A: Baseline Financials + County FE,16380,412,-0.021,0.7392,0.019,0.8643,0.3244
+Rate Spread — No Chattel (pct pts),"Spec B: + Product (FHA/VA), CLTV & 50% DTI",16380,412,-0.116,0.0493,-0.032,0.7664,0.442
+Rate Spread — No Chattel (pct pts),Spec C: + Within-Lender Fixed Effects (LEI),16380,412,-0.011,0.5234,-0.007,0.7642,0.7642
