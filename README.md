@@ -1,26 +1,28 @@
-# Spatial Pricing  & Seven-Channel Origination Source Sorting in 2025 West Michigan Mortgage Lending
+# Spatial Pricing & Seven-Channel Origination Source Sorting in 2025 West Michigan Mortgage Lending
 
 Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC Home Mortgage Disclosure Act (HMDA)** filings across **10 West Michigan counties** (*Allegan, Barry, Ionia, Kalamazoo, Kent, Montcalm, Muskegon, Newaygo, Oceana, and Ottawa*).
 
 ## Quick Links: Whitepaper & Live Interactive MapLibre Suite
 
-* 📄 **Full Whitepaper (PDF):** [`West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf`](West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf)
+- 📄 **Full Whitepaper (PDF):** [`West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf`](West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf)
+- 🗺️ **Map 1 — Regional Geography, LISA Hotspots & Chattel Overlay:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_interactive_choropleth.html) | [Source HTML](maps/west_mi_2025_interactive_choropleth.html)
+- 🗺️ **Map 2 — Tract Application & Origination Counts:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_bank_lender_applications_map.html) | [Source HTML](maps/west_mi_2025_bank_lender_applications_map.html)
+- 🗺️ **Map 3 — 7-Channel & Originator APOR Spread Explorer:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_channel_originator_apor_map.html) | [Source HTML](maps/west_mi_2025_channel_originator_apor_map.html)
+
 > **Spatial Privacy & Coordinate Note (Tract-Bounded Dry-Land Jittering):** Under Regulation C (`12 CFR § 1003.6`), public HMDA filings redact property street addresses and report geography at the 11-digit Census tract (`GEOID`) level. To prevent overlapping markers from stacking on a single tract centroid while preserving loan-level hover diagnostics, Maps 2 and 3 place each filing via deterministic seeded sampling inside its reported Census tract polygon (after masking Great Lakes `9900` tracts and Census TIGER/Line inland water bodies). Coordinates represent **tract-level density and pricing mix**—not specific parcels, residential lots, or borrower street addresses at high zoom.
-* 🗺️ **Map 1 — Regional Geography, LISA Hotspots & Chattel Overlay:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_interactive_choropleth.html) | [Source HTML](maps/west_mi_2025_interactive_choropleth.html)
-* 🗺️ **Map 2 — Tract Application & Origination Counts:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_bank_lender_applications_map.html) | [Source HTML](maps/west_mi_2025_bank_lender_applications_map.html)
-* 🗺️ **Map 3 — 7-Channel & Originator APOR Spread Explorer:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-analysis/maps/west_mi_2025_channel_originator_apor_map.html) | [Source HTML](maps/west_mi_2025_channel_originator_apor_map.html)
+
 ## 1. Data Funnel & Sample Architecture
 
 | Pipeline Stage | Filter / Methodological Scope | Filings / Loans | Active LEIs | Mean APR Spread |
 | :--- | :--- | :---: | :---: | :---: |
 | **Regional HMDA Universe** | All 2025 LAR filings across 10 West Michigan counties | 78,788 | 432 | — |
-| **Stage 1 Priced Purchases** | First-lien, principal-residence home-purchase originations (`action_taken = 1`) with reported `rate_spread` across `416` land-only Census tracts (`409` LISA-evaluated tracts with `>= 5` priced loans; `9900` Great Lakes offshore water tracts excluded) | 17,916 | 306 | ~41.6 bps *(includes chattel)* |
+| **Stage 1 Priced Purchases** | First-lien, principal-residence home-purchase originations (`action_taken = 1`) with reported `rate_spread` across `416` land-only Census tracts (`409` LISA-evaluated tracts with `>= 5` priced loans; `9900` Great Lakes offshore water tracts excluded) | 17,916 | 306 | +43.7 bps *(includes chattel)* |
 | **Gate-1 Chattel & Hygiene Screen** | Isolates **11 Tier 8 Manufactured-Home / Chattel Specialists** (e.g., *21st Mortgage*, *Triad*, *Vanderbilt*) and HMDA decimal/unit outliers prior to real-property pricing regressions; backfills missing bank CLTVs from `loan_amount / property_value` (*JPMorgan Chase*, *PNC*) | −1,281 | −11 | — |
 | **Stage 2 Real-Property Sample** | **Canonical real-property purchase sample (`stage2_clean_real_property_2025.csv`)** | **16,635** | **295** | **23.9 bps** |
 
 ## 2. Deterministic 5-Gate Institutional Taxonomy & Dual-Channel Intake Split
 
-`channel_taxonomy_engine.py` classifies all 432 filing LEIs via FFIEC/NIC/NCUA charter records, GLEIF ultimate-parent BHC consolidation (e.g., rolling *Macatawa Bank* and sister charters into *Wintrust Financial Corp.*, while disambiguating East Lansing's *First National Bank of America* from *Bank of America* by LEI), and loan-level `submission_of_application` broker/TPO intake flags:
+`channel_taxonomy_engine.py` classifies all 432 filing LEIs via FFIEC/NIC/NCUA charter records, GLEIF ultimate-parent consolidation (collapsing multi-charter financial institutions under their parent holding company and reviewing similarly named institutions—such as *Citizens*, *Peoples*, *First National*, etc.—by exact LEI to prevent cross-entity conflation), and loan-level `submission_of_application` broker/TPO intake flags:
 
 | Tier | Institutional Channel | Modal Loans (`entity_tier_id`) | Modal Share | Loan-Intake Count (`orig_tier_id`) | Net Intake Shift | Peer-Adjusted Spread vs. Controls |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -38,20 +40,19 @@ Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC
 
 ## 3. Core Econometric & Spatial Findings
 
-
 1. **Place-Based CRA Asymmetry & Cross-Channel Sorting (`5-Panel Series, N = 16,635`):**
-   * **Overall Market (`Panel A`):** Objective loan and borrower underwriting controls (`log_loan_amount`, `log_income`, `CLTV`, `DTI`, `50% AUS cliff`, `FHA/VA/USDA`, and county fixed effects) reduce raw Black–White (`+13.5 bps`) and Hispanic–White (`+13.0 bps`) spread differences to `+2.2 bps` and `+5.3 bps`.
-   * **Inside CRA-Targeted Tracts (`Panels B & D`) vs. Outside (`Panel E`, `'Neither'` Tracts, `N = 13,168`):** Inside LMI-Only (`0.0 bps`) and Dual LMI & Majority-Minority (`-6.7 bps`, `61.4%` bank and credit-union capture) tracts, Black pricing gaps disappear. Outside designated neighborhoods in `'Neither'` tracts—where place-based CRA tract credit turns off—Black chartered-bank share falls from `28.5%` to `17.8%`, non-bank share rises to `50.9%` (vs. `38.7%` for `>=80% MFI` Non-Hispanic White buyers at `+1.0 bps` parity), and a `+7.6 bps` gap reappears.
-   * **Within-Lender Collapse (`LEI FE`):** Adding institution fixed effects (`C(lei)`) collapses post-fundamentals Hispanic/Latino residuals from `+5.3` to `+1.8 bps` regionally, `+9.9` to `+1.8 bps` in Dual tracts, and `+6.0` to `+2.6 bps` in `'Neither'` tracts, demonstrating cross-channel sorting between deposit-funded banks/credit unions and higher-spread broker/retail non-banks.
-2. **Manufactured-Home Chattel Drives Macro Spatial Hotspots (`Stage 1 LISA`):** Across the `409` evaluated land tracts, excess rate spread exhibits strong spatial clustering (Global Moran's $I = 0.1778$, $Z = 6.15$, $p = 0.001$), with `13` High-High hotspots aligning with manufactured-home communities and Tier 8 chattel lending rather than conventional neighborhood redlining. Real-estate-titled manufactured homes inside Stage 2 (`n = 433`) carry a `+18.82 bps` collateral premium, and restricting Stage 2 to site-built-only homes (`N = 16,202`) leaves all seven channel differentials intact.
+   - **Overall Market (`Panel A`):** Objective loan and borrower underwriting controls (`log_loan_amount`, `log_income`, `CLTV`, `DTI`, `50% AUS cliff`, `FHA/VA/USDA`, and county fixed effects) reduce raw Black–White (`+13.5 bps`) and Hispanic–White (`+13.0 bps`) spread differences to `+2.2 bps` and `+5.3 bps`.
+   - **Inside CRA-Targeted Tracts (`Panels B & D`) vs. Outside (`Panel E`, `'Neither'` Tracts, `N = 13,168`):** Inside LMI-Only (`0.0 bps`) and Dual LMI & Majority-Minority (`-6.7 bps`, `61.4%` bank and credit-union capture) tracts, Black pricing gaps disappear. Outside designated neighborhoods in `'Neither'` tracts—where place-based CRA tract credit turns off—Black chartered-bank share falls from `28.5%` to `17.8%`, non-bank share rises to `50.9%` (vs. `38.7%` for `>=80% MFI` Non-Hispanic White buyers at `+1.0 bps` parity), and a `+7.6 bps` gap reappears.
+   - **Within-Lender Collapse (`LEI FE`):** Adding institution fixed effects (`C(lei)`) collapses post-fundamentals Hispanic/Latino residuals from `+5.3` to `+1.8 bps` regionally, `+9.9` to `+1.8 bps` in Dual tracts, and `+6.0` to `+2.6 bps` in `'Neither'` tracts, demonstrating cross-channel sorting between deposit-funded banks/credit unions and higher-spread broker/retail non-banks.
+2. **Manufactured-Home Chattel Drives Macro Spatial Hotspots (`Stage 1 LISA`):** Across the `409` evaluated land tracts, excess rate spread exhibits strong spatial clustering (Global Moran's $I = 0.1778$, $z = 6.72$, $p = 0.001$), with `13` High-High hotspots aligning with manufactured-home communities and Tier 8 chattel lending rather than conventional neighborhood redlining. Real-estate-titled manufactured homes inside Stage 2 (`n = 433`) carry a `+18.8 bps` collateral premium, and restricting Stage 2 to site-built-only homes (`N = 16,202`) leaves all seven channel differentials intact.
 
 ## 4. Repository Pipeline & Three-Map Interactive Suite
 
-* `00_pipeline_overview_west_michigan_housing.ipynb` — Pipeline architecture and artifact integrity checks.
-* `01_data_prep_west_michigan_housing.ipynb` — HMDA LAR ingestion, FFIEC/ACS demographic joins, and land-only tract filtering.
-* `channel_taxonomy_engine.py` — Deterministic 5-gate institutional scorecard and Stage 2 real-property export engine.
-* `02_analysis_west_michigan_housing.ipynb` — Staged OLS / `LEI FE` models, 5-panel location progression, 7-channel BHC leaderboard, dual-channel intake split, and tail-bar audit (*AFR* FHA/USDA MIP & *Arbor Financial CU* Kalamazoo portfolio discount).
-* `03_map_analysis_west_michigan_housing.ipynb` — Builds `tract_7channel_maplibre_layer_2025.csv` and three symmetrical MapLibre HTML explorers:
+- `00_executive_summary_west_michigan_housing.ipynb` — Executive summary, pipeline architecture, and artifact integrity checks.
+- `01_data_prep_west_michigan_housing.ipynb` — HMDA LAR ingestion, FFIEC/ACS demographic joins, and land-only tract filtering.
+- `channel_taxonomy_engine.py` — Deterministic 5-gate institutional scorecard and Stage 2 real-property export engine.
+- `02_analysis_west_michigan_housing.ipynb` — Staged OLS / `LEI FE` models, 5-panel location progression, 7-channel BHC leaderboard, dual-channel intake split, and tail-bar audit (*AFR* FHA/USDA MIP & *Arbor Financial CU* Kalamazoo portfolio discount).
+- `03_map_analysis_west_michigan_housing.ipynb` — Builds `tract_7channel_maplibre_layer_2025.csv` and three symmetrical MapLibre HTML explorers:
   1. **`west_mi_2025_interactive_choropleth.html`** — 8-layer tract geography, LISA spread hotspots, and manufactured-home/chattel overlays.
   2. **`west_mi_2025_bank_lender_applications_map.html`** — Tract application and origination counts with dark-rimmed disposition dots.
   3. **`west_mi_2025_channel_originator_apor_map.html`** — Unshaded 7-channel and originator APOR pricing explorer with per-loan contract note rates, APR spreads over APOR, underwriting-expected spreads, net excess spreads, intake mode, and HPML status.
