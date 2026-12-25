@@ -1,4 +1,4 @@
-# Spatial Pricing Disparities & Seven-Channel Institutional Sorting in 2025 West Michigan Mortgage Lending
+# Spatial Pricing  & Seven-Channel Origination Source Sorting in 2025 West Michigan Mortgage Lending
 
 Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC Home Mortgage Disclosure Act (HMDA)** filings across **10 West Michigan counties** (*Allegan, Barry, Ionia, Kalamazoo, Kent, Montcalm, Muskegon, Newaygo, Ottawa, and Van Buren*).
 
