@@ -56,3 +56,29 @@ Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC
   1. **`west_mi_2025_interactive_choropleth.html`** — 8-layer tract geography, LISA spread hotspots, and manufactured-home/chattel overlays.
   2. **`west_mi_2025_bank_lender_applications_map.html`** — Tract application and origination counts with dark-rimmed disposition dots.
   3. **`west_mi_2025_channel_originator_apor_map.html`** — Unshaded 7-channel and originator APOR pricing explorer with per-loan contract note rates, APR spreads over APOR, underwriting-expected spreads, net excess spreads, intake mode, and HPML status.
+
+
+## Replication Notes: Landmines to Avoid if Replicating Internally
+
+Replicating regional mortgage pricing and spatial econometric models directly from public FFIEC/CFPB HMDA files surfaces several data-hygiene and specification traps that materially distort naive regressions:
+
+1. **Unscaled 100x Decimal `rate_spread` Filing Errors (`interest_rate` Cross-Check Required):**
+   FFIEC instructions require `rate_spread` in percentage points (`3.80` = `380 bps`), not decimal proportions (`0.038`). In the 2025 West Michigan release, a state-licensed FinTech chattel lender (Zippy Loans, LLC; `n = 66` complete-data originations) reported a mean `rate_spread` of `0.038` on loans carrying `9.48%` mean contract note rates in a `~6.6%` APOR market. Because `+0.038 pp` (`+3.8 bps`) falls inside prime conforming mortgage ranges, it passed federal syntactic edit checks and masquerades in uncleaned summaries as the lowest-cost lender in the region. Always audit `rate_spread` against `interest_rate - APOR` by LEI before modeling.
+
+2. **Personal-Property Chattel Masquerading as Geographic "Redlining" (Gate 1 vs. Gate 2 Precedence):**
+   HMDA pools UCC Article 9 personal-property manufactured-home installment loans (`+456.3 bps` mean spread, `99.6%` HPML, `$65k` median loan) with real-estate mortgages, while partially exempt community depositories report `Exempt` on `manufactured_home_secured_property_type`. Without quarantining chattel-specialist LEIs (Tier 8: `11` LEIs, `n = 748` loans), rural/suburban manufactured-home parks dominate all `11` top Stage 1 Anselin LISA "excess-spread hotspots" and steepen the `log(loan_amount)` slope from `-40.0 bps` to `-170.8 bps` (artificially flipping `is_LMI` to `-12.1 bps` in pooled OLS). Note that `channel_taxonomy_engine.py` evaluates Gate 1 (Chattel Quarantine, including the `<$90k` regional median-loan cutoff) ahead of Gate 2 (Depository Charter), sweeping `3` low-dollar out-of-footprint depository loans into Tier 8 (`16,635` vs. `16,638`).
+
+3. **Money-Center Bank `CLTV` Backfill (`loan_amount / property_value`):**
+   Several large chartered banks (including JPMorgan Chase, `n = 194`, and PNC Bank, `n = 77`) leave `combined_loan_to_value_ratio` blank or `Exempt` on purchase originations where numeric `loan_amount` and `property_value` are fully populated. Dropping missing `CLTV` rows naively purges ~270 prime super-regional bank loans; backfilling `100 * (loan_amount / property_value)` (bounded to `[1, 200]`) preserves representative Tier 1 depository volume.
+
+4. **Fixed Closing-Cost Amortization & Portable vs. Place-Gated Discounts:**
+   HMDA `rate_spread` reflects all-in APR rather than note rate alone, so amortizing `$4,201` in median fixed closing costs over smaller starter principals mechanically inflates APR (`ln(loan_amount)` must be controlled). Separately, borrower `<80% Area MFI` must be modeled alongside tract LMI flags to avoid ecological fallacy: GSE *HomeReady*/*Home Possible* LLPA waivers and CRA Borrower-Distribution scoring travel into non-CRA "Neither" tracts (`-10.2` to `-33.9 bps`), whereas place-gated CRA/SPCP bank discounts (`-7` to `-19 bps`) shut off at the tract boundary.
+
+5. **GLEIF Parent Consolidation vs. Homonym Charters & Hybrid Wholesale Desks:**
+   Multi-charter banks must be consolidated to ultimate parent BHCs via GLEIF API relationships for supervisory asset-tiering (`>=$100B`, `$10B-$100B`, `<$10B`), while keying strictly on 20-character `lei` strings so similarly named independent charters (*Citizens*, *Peoples*, *First National*) are never merged by name. In addition, modal entity classification (`entity_tier_id`) should be paired with loan-level `submission_of_application == 2` checks, which uncover `324` net broker-originated loans routed through wholesale desks of hybrid Retail/FinTech IMBs (`-8.0 bps` within-LEI wholesale discount, `p = 0.028` across `n = 716` hybrid loans).
+
+6. **Target Leakage in Denial Models, Incidental Parameters & `Race Not Available` Selection:**
+   Post-decision pricing fields (`rate_spread`, `total_loan_costs`, `hoepa_status`) exist only on originated/approved loans and cause severe target leakage if included in denial models. For binary `is_hpml` and `is_denied` outcomes across `295–306` LEIs, pair Spec B Logit with a Spec C fixed-effects Linear Probability Model (LPM) and tract-clustered (`GEOID`) SEs so smaller single-outcome lenders are not dropped via logit separation. Keep `Race Not Available` (`n = 3,216` decided apps; `36.50%` denial; `+79.6 bps` spread, concentrated in online intake) as an explicit category rather than folding it into the reference group.
+
+7. **Regulation C Address Redaction & GitHub Map Deployment:**
+   Public HMDA redacts street addresses to 11-digit Census tracts (`12 CFR 1003.6`). Point-level MapLibre layers (`maps/*.html`) subtract Great Lakes water tracts (`9900xx`) and TIGER/Line inland lakes before applying fixed-seed dry-land jitter within each filing's reported tract—depicting tract-level density rather than parcel addresses. Strip inline Plotly HTML outputs from `03_map_analysis_west_michigan_housing.ipynb` before committing so `.ipynb` files stay lightweight (~125 KB), and push the standalone `maps/*.html` artifacts (34–78 MB) via Git CLI with `.nojekyll` at the repo root.
