@@ -1,6 +1,13 @@
 # Spatial Pricing  & Seven-Channel Origination Source Sorting in 2025 West Michigan Mortgage Lending
 
-Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC Home Mortgage Disclosure Act (HMDA)** filings across **10 West Michigan counties** (*Allegan, Barry, Ionia, Kalamazoo, Kent, Montcalm, Muskegon, Newaygo, Ottawa, and Van Buren*).
+Empirical spatial econometric and institutional-channel analysis of **2025 FFIEC Home Mortgage Disclosure Act (HMDA)** filings across **10 West Michigan counties** (*Allegan, Barry, Ionia, Kalamazoo, Kent, Montcalm, Muskegon, Newaygo, Oceana, and Ottawa*).
+
+## Quick Links: Whitepaper & Live Interactive MapLibre Suite
+
+* 📄 **Full Whitepaper (PDF):** [`West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf`](West_Michigan_2025_HMDA_Mortgage_Pricing_Whitepaper.pdf)
+* 🗺️ **Map 1 — Regional Geography, LISA Hotspots & Chattel Overlay:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-disparities/maps/west_mi_2025_interactive_choropleth.html) | [Source HTML](maps/west_mi_2025_interactive_choropleth.html)
+* 🗺️ **Map 2 — Tract Application & Origination Counts:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-disparities/maps/west_mi_2025_bank_lender_applications_map.html) | [Source HTML](maps/west_mi_2025_bank_lender_applications_map.html)
+* 🗺️ **Map 3 — 7-Channel & Originator APOR Spread Explorer:** [Open Live Map](https://justin-vanbeek.github.io/west-mi-hmda-spatial-disparities/maps/west_mi_2025_channel_originator_apor_map.html) | [Source HTML](maps/west_mi_2025_channel_originator_apor_map.html)
 
 ## 1. Data Funnel & Sample Architecture
 
